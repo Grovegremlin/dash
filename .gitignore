@@ -1,0 +1,67 @@
+# Environment files (sensitive information)
+.env
+.env.local
+.env.production
+.env.development
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyc
+*.pyo
+
+# Data directories (may contain large or sensitive files)
+/cleaned_data
+/cleaned_data_v2
+/cleaned_data_v3
+#/cleaned_data_v4
+/source_data
+/pdf_analysis_output
+/test_images_json
+/trial_notes
+/trial_selections
+/sponsor_discovery_output
+/analyses
+
+# Virtual environments
+/msc_venv
+/venv
+/env
+.venv
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# pytest
+.pytest_cache/
+.coverage
+
+#/documents
+/document_not_include

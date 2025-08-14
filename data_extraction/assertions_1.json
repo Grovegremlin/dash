@@ -1,0 +1,67 @@
+[
+  {
+    "text": "The groups were balanced with respect to age, sex, donor type, preparative regimen, GVHD prophylaxis, and GVHD severity.",
+    "type": "mechanism",
+    "section": "RESULTS"
+  },
+  {
+    "text": "One of these 3 patients showed an improvement in their GVHD symptoms after initiating second-line agents.",
+    "type": "efficacy",
+    "section": "RESULTS"
+  },
+  {
+    "text": "The remaining 2 patients achieved significant improvement in their GVHD without second-line therapy: 1 patient had stage iii skin aGVHD that improved to stage i by day 7, but had a traumatic fall and died of intracranial hemorrhage on day 13.",
+    "type": "efficacy",
+    "section": "RESULTS"
+  },
+  {
+    "text": "Additionally, the source of MSCs was evaluated with regards to impact on response.",
+    "type": "mechanism",
+    "section": "RESULTS"
+  },
+  {
+    "text": "One of the key advantages of MSCs is that histocompatibility matching has not been required for therapeutic effect [19].",
+    "type": "mechanism",
+    "section": "RESULTS"
+  },
+  {
+    "text": "The MSCs do not express HLA class II histocompatibility antigens, and furthermore, do not express accessory molecules, CD40, CD80, and CD86, required for immune cell activation.",
+    "type": "mechanism",
+    "section": "RESULTS"
+  },
+  {
+    "text": "This study represents the first prospective trial of third-party, unmatched MSCs for the treatment of de novo aGVHD.",
+    "type": "efficacy",
+    "section": "RESULTS"
+  },
+  {
+    "text": "It is hypothesized that the broad immunomodulatory properties of MSCs, responsible for the secretion of multiple anti-inflammatory cytokines, are more effective than targeted small molecules or biologics for the treatment of GVHD.",
+    "type": "mechanism",
+    "section": "RESULTS"
+  },
+  {
+    "text": "All infusions were well tolerated with no acute infusional toxicity and no adverse events associated with Prochymal infusions.",
+    "type": "safety",
+    "section": "RESULTS"
+  },
+  {
+    "text": "The use of MSCs is a promising new strategy in the treatment of aGVHD.",
+    "type": "efficacy",
+    "section": "DISCUSSION"
+  },
+  {
+    "text": "MSCs give rise to mesodermal tissue types including bone, cartilage, tendon, muscle,",
+    "type": "mechanism",
+    "section": "DISCUSSION"
+  },
+  {
+    "text": "Our study was not designed to assess the optimal dose and schedule of Prochymal administration.",
+    "type": "efficacy",
+    "section": "DISCUSSION"
+  },
+  {
+    "text": "Five patients who achieved a CR had flares of their GVHD that required second-line therapy, suggesting that 2 doses of Prochymal may be insufficient to maintain a CR.",
+    "type": "efficacy",
+    "section": "DISCUSSION"
+  }
+]
